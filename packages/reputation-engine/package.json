@@ -1,0 +1,19 @@
+{
+  "name": "reputation-engine",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/scorer.ts",
+  "scripts": { "test": "jest --passWithNoTests" },
+  "devDependencies": {
+    "@types/jest": "29.5.12",
+    "jest": "29.7.0",
+    "ts-jest": "29.2.3",
+    "typescript": "5.4.5"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": ["**/__tests__/**/*.test.ts"],
+    "globals": { "ts-jest": { "tsconfig": "tsconfig.json" } }
+  }
+}
